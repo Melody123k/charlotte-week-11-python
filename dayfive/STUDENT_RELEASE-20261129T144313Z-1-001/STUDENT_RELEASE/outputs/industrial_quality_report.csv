@@ -1,0 +1,19 @@
+timestamp,well_id,depth_m,las_match,quality_status,missing_pressure,missing_temperature,missing_flow
+2026-09-01 00:00:00,DEMO_WELL_11,1450,True,Matched LAS depth,False,False,False
+2026-09-01 04:00:00,DEMO_WELL_11,1451,True,Matched LAS depth,False,False,False
+2026-09-01 08:00:00,DEMO_WELL_11,1452,True,Matched LAS depth,False,False,False
+2026-09-01 12:00:00,DEMO_WELL_11,1453,True,Matched LAS depth,False,False,False
+2026-09-01 16:00:00,DEMO_WELL_11,1454,True,Matched LAS depth,False,False,False
+2026-09-01 20:00:00,DEMO_WELL_11,1455,True,Matched LAS depth,True,False,False
+2026-09-02 00:00:00,DEMO_WELL_11,1456,True,Matched LAS depth,False,False,False
+2026-09-02 04:00:00,DEMO_WELL_11,1457,True,Matched LAS depth,False,False,False
+2026-09-02 08:00:00,DEMO_WELL_11,1450,True,Matched LAS depth,False,False,False
+2026-09-02 12:00:00,DEMO_WELL_11,1451,True,Matched LAS depth,False,False,False
+2026-09-02 16:00:00,DEMO_WELL_11,1452,True,Matched LAS depth,False,False,False
+2026-09-02 20:00:00,DEMO_WELL_11,1453,True,Matched LAS depth,False,False,False
+2026-09-03 00:00:00,DEMO_WELL_11,1454,True,Matched LAS depth,False,False,False
+2026-09-03 04:00:00,DEMO_WELL_11,1499,False,Unmatched LAS depth - quarantined,False,False,False
+2026-09-03 08:00:00,DEMO_WELL_11,1456,True,Matched LAS depth,False,False,False
+2026-09-03 12:00:00,DEMO_WELL_11,1457,True,Matched LAS depth,False,False,False
+2026-09-03 16:00:00,DEMO_WELL_11,1450,True,Matched LAS depth,False,False,False
+2026-09-03 20:00:00,DEMO_WELL_11,1451,True,Matched LAS depth,False,False,False

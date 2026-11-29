@@ -1,0 +1,54 @@
+{
+    "source_columns": [
+        "sample_id",
+        "mean_radius",
+        "mean_texture",
+        "mean_perimeter",
+        "mean_area",
+        "lab_site",
+        "instrument"
+    ],
+    "numeric_features": [
+        "mean_radius",
+        "mean_texture",
+        "mean_perimeter",
+        "mean_area",
+        "area_per_radius_sq",
+        "texture_perimeter_ratio"
+    ],
+    "categorical_features": [
+        "lab_site",
+        "instrument",
+        "region"
+    ],
+    "processed_feature_columns": [
+        "numeric__mean_radius",
+        "numeric__mean_texture",
+        "numeric__mean_perimeter",
+        "numeric__mean_area",
+        "numeric__area_per_radius_sq",
+        "numeric__texture_perimeter_ratio",
+        "categorical__lab_site_EAST",
+        "categorical__lab_site_NORTH",
+        "categorical__lab_site_WEST",
+        "categorical__instrument_SCAN_A",
+        "categorical__instrument_SCAN_B",
+        "categorical__region_Region_1",
+        "categorical__region_Region_2",
+        "categorical__region_Region_3"
+    ],
+    "train_rows": 140,
+    "test_rows": 36,
+    "split": "80/20",
+    "random_state": 42,
+    "imputation": {
+        "numeric": "Median fitted on training data only",
+        "categorical": "Most frequent fitted on training data only"
+    },
+    "scaling": "StandardScaler fitted on training data only",
+    "encoding": "OneHotEncoder fitted on training data only",
+    "invalid_mean_area_rule": "Rows with missing or nonpositive mean_area are excluded.",
+    "outlier_rule": "IQR outliers are flagged for review, not automatically deleted.",
+    "metadata_rule": "Unmatched lab_site values receive region UNKNOWN.",
+    "limitations": "This is a data preparation exercise, not a clinical prediction or diagnosis system."
+}
